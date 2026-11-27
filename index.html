@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f2eee5">
+  <meta name="description" content="Thera Kitchen — thoughtful botanical beauty, formulated with intention.">
+  <title>Thera Kitchen — The Serum Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/cinematic.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="index.html">THERA KITCHEN<span>BOTANICAL BEAUTY STUDIO</span></a>
+    <nav aria-label="Main navigation"><a href="shop.html">SHOP</a><a href="workshops.html">WORKSHOPS</a><a href="about.html">OUR STORY</a><a href="contact.html">CONTACT</a></nav>
+    <a class="bag-link" href="shop.html">DISCOVER <span>↗</span></a>
+  </header>
+
+  <main>
+    <div class="story" id="story">
+      <div class="serum-film" id="serumFilm" aria-hidden="true">
+        <img id="serumFrame" src="assets/serum-frames/frame-01.webp" alt="">
+      </div>
+      <div class="webgl-stage" aria-hidden="true"><canvas id="liquidCanvas"></canvas><div class="webgl-fallback"></div></div>
+
+      <section class="scene scene-hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><p class="eyebrow">A MORE THOUGHTFUL KIND OF BEAUTY</p><h1 id="hero-title">Let nature<br>leave its <i>mark.</i></h1><p class="hero-sub">Botanical inspiration. Thoughtful formulation. Beauty made with intention.</p><a class="round-link" href="#the-drop">SCROLL TO DISCOVER <span>↓</span></a></div>
+
+        <div class="scene-index">01 <span>—</span> 05</div>
+      </section>
+
+      <section class="scene scene-drop" id="the-drop">
+        <div class="scene-copy left reveal"><p class="eyebrow">THE BEGINNING</p><h2>One drop.<br><i>Infinite</i> intention.</h2><p>Every formula begins with a question: what does the skin need, and how can we create with care?</p><a class="under-link" href="about.html">MEET OUR APPROACH ↗</a></div>
+        <div class="side-note">A LITTLE GOES A LONG WAY</div><div class="scene-index">02 <span>—</span> 05</div>
+      </section>
+
+      <section class="scene scene-flow">
+        <div class="scene-copy right reveal"><p class="eyebrow">THE FORMULATION</p><h2>Carefully<br>considered.<br><i>Beautifully</i> made.</h2><p>We bring a formulator's curiosity to everyday rituals—pairing botanical inspiration with ingredient knowledge and thoughtful craft.</p><a class="under-link" href="about.html">OUR FORMULATION PHILOSOPHY ↗</a></div>
+        <div class="scene-index">03 <span>—</span> 05</div>
+      </section>
+
+      <section class="scene scene-ingredients">
+        <div class="scene-copy left reveal"><p class="eyebrow">THE INGREDIENT STORY</p><h2>Know what<br>goes <i>into</i> it.</h2><p>We believe understanding ingredients is part of enjoying your beauty rituals. Discover the thought behind the textures, choices and details.</p><a class="under-link" href="shop.html">EXPLORE THE COLLECTION ↗</a></div>
+        <div class="ingredient-orbit"><span>BOTANICAL INSPIRATION</span><span>THOUGHTFUL FORMULATION</span><span>MADE WITH INTENTION</span></div>
+        <div class="scene-index">04 <span>—</span> 05</div>
+      </section>
+
+      <section class="scene scene-finish">
+        <div class="finish-copy reveal"><p class="eyebrow">THE THERA KITCHEN EXPERIENCE</p><h2>Make room<br>for <i>your</i> ritual.</h2><p>Discover handmade beauty, learn the art of formulation, and find a more personal way to care.</p><div class="finish-actions"><a class="pill-link dark" href="shop.html">SHOP THE COLLECTION ↗</a><a class="pill-link" href="workshops.html">EXPLORE WORKSHOPS ↗</a></div></div>
+        <div class="serum-pool" aria-hidden="true"><span></span></div>
+        <div class="scene-index">05 <span>—</span> 05</div>
+      </section>
+    </div>
+
+    <section class="closing-note"><p class="eyebrow">A NOTE FROM OUR STUDIO</p><p>Good beauty begins with <i>good questions.</i></p><a href="about.html">GET TO KNOW THERA KITCHEN ↗</a></section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="index.html">THERA KITCHEN<span>BOTANICAL BEAUTY STUDIO</span></a><div class="footer-links"><a href="shop.html">SHOP</a><a href="workshops.html">WORKSHOPS</a><a href="about.html">OUR STORY</a><a href="contact.html">CONTACT</a></div><small>© 2026 THERA KITCHEN · MADE WITH INTENTION</small></footer>
+  <script src="assets/cinematic.js"></script>
+  <script type="module" src="assets/liquid-3d.js"></script>
+</body>
+</html>

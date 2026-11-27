@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap');
+:root{--paper:#f1ede4;--ink:#28251f;--muted:#756e62;--gold:#bd8348;--line:rgba(40,37,31,.2);--serif:'Italiana',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--pad:clamp(22px,6vw,92px)}*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.65 var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}.topbar{height:88px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:20;top:0;left:0;width:100%;border-bottom:1px solid var(--line)}.wordmark{font:25px/1 var(--serif);letter-spacing:.12em}.wordmark span{display:block;font:8px var(--sans);letter-spacing:.28em;margin-top:8px}.topbar nav,.footer-links{display:flex;gap:clamp(16px,3vw,42px)}.topbar nav a,.bag-link,.footer-links a{font-size:9px;letter-spacing:.19em}.bag-link{border:1px solid var(--ink);padding:11px 16px}.bag-link span{margin-left:12px}.story{position:relative;isolation:isolate}.scene{height:100svh;min-height:690px;position:relative;overflow:hidden;padding:140px var(--pad) 70px;display:flex;align-items:center}.scene:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.24),transparent 68%)}.scene-hero{min-height:780px;height:100svh;align-items:center}.hero-copy{position:relative;z-index:4;width:44%;padding-top:40px}.eyebrow{font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:#81796c;margin:0 0 24px}.hero-copy h1,.scene-copy h2,.finish-copy h2{font:clamp(64px,8.4vw,124px)/.88 var(--serif);letter-spacing:-.035em;font-weight:400;margin:0}.hero-copy h1 i,.scene-copy h2 i,.finish-copy h2 i,.closing-note i{font-weight:400}.hero-sub{max-width:340px;margin:28px 0 34px;color:var(--muted);font-size:13px}.round-link{display:inline-flex;align-items:center;gap:22px;font-size:8px;letter-spacing:.2em;border-bottom:1px solid var(--ink);padding-bottom:10px}.round-link span{font-size:17px}.hero-product{position:absolute;z-index:3;width:min(36vw,420px);height:600px;right:14%;top:50%;transform:translateY(-48%);display:flex;align-items:center;flex-direction:column;filter:drop-shadow(0 30px 28px rgba(64,45,24,.13))}.dropper-cap{width:70px;height:105px;border-radius:16px 16px 7px 7px;background:linear-gradient(90deg,#4b3025,#a16d4c 30%,#503327 80%,#30221d);position:relative;z-index:3}.dropper-cap:after{content:'';position:absolute;inset:8px 13px;border-left:1px solid rgba(255,255,255,.22);border-right:1px solid rgba(0,0,0,.18)}.dropper-neck{height:35px;width:55px;background:linear-gradient(90deg,#b98b59,#f1d7a8,#9a693f);margin-top:-2px}.bottle{position:relative;width:235px;height:390px;margin-top:-1px}.bottle-shoulder{height:45px;width:175px;margin:auto;background:linear-gradient(90deg,rgba(255,255,255,.45),rgba(198,163,119,.22),rgba(255,255,255,.6));border:1px solid rgba(153,113,73,.35);border-bottom:0;border-radius:28px 28px 0 0}.bottle-glass{position:absolute;top:35px;bottom:10px;left:0;right:0;border:1px solid rgba(151,111,71,.46);border-radius:23px 23px 35px 35px;background:linear-gradient(90deg,rgba(255,255,255,.62),rgba(224,207,177,.18) 23%,rgba(255,255,255,.36) 70%,rgba(166,125,81,.2));overflow:hidden;box-shadow:inset 12px 0 18px rgba(255,255,255,.28),inset -8px 0 16px rgba(120,78,41,.08)}.serum-fill{position:absolute;left:5px;right:5px;bottom:5px;height:68%;border-radius:0 0 28px 28px;background:linear-gradient(90deg,rgba(173,104,38,.56),rgba(239,190,108,.7) 35%,rgba(255,225,163,.55) 55%,rgba(166,91,34,.55));}.serum-fill:before{content:'';position:absolute;left:0;right:0;top:-8px;height:15px;border-radius:50%;background:rgba(234,186,111,.6)}.bottle-shine{position:absolute;top:22px;left:19px;width:12px;height:260px;border-radius:50%;background:rgba(255,255,255,.42);filter:blur(4px)}.bottle-label{position:absolute;z-index:2;top:112px;left:18px;right:18px;height:118px;background:rgba(245,240,228,.87);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#3a3026}.bottle-label small{font-size:7px;letter-spacing:.2em}.bottle-label b{font:24px/.9 var(--serif);letter-spacing:.08em;margin:9px 0}.bottle-label span{font-size:6px;letter-spacing:.15em}.bottle-base{position:absolute;bottom:0;left:8px;right:8px;height:12px;border-radius:50%;background:rgba(255,255,255,.45)}.pipette{height:100px;width:5px;background:linear-gradient(90deg,#8b6042,#e2c59b,#805339);position:absolute;top:110px;z-index:4}.first-drop{position:absolute;top:204px;width:12px;height:21px;border-radius:70% 30% 65% 35%;background:radial-gradient(circle at 30% 25%,#fff0c8,#d99b50 60%,#9b5d2b);transform:rotate(45deg);z-index:5;animation:dropPulse 2.5s ease-in-out infinite}.product-caption{position:absolute;bottom:0;font-size:8px;letter-spacing:.22em;color:#766b5d}.serum-flow{position:absolute;z-index:2;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.serum-flow path{fill:none;stroke-linecap:round;stroke-linejoin:round}.flow-glow{stroke:#d59a50;stroke-width:46;opacity:.12;filter:url(#serumGlow)}.flow-base{stroke:url(#serumGradient);stroke-width:25;opacity:.9}.flow-highlight{stroke:rgba(255,246,218,.75);stroke-width:4;opacity:.85}.scene-copy{position:relative;z-index:4;width:min(42%,480px)}.scene-copy.left{margin-right:auto}.scene-copy.right{margin-left:auto}.scene-copy h2,.finish-copy h2{font-size:clamp(58px,7vw,100px)}.scene-copy p:not(.eyebrow),.finish-copy>p:not(.eyebrow){font-size:13px;max-width:340px;color:var(--muted);margin:25px 0}.under-link{display:inline-block;font-size:8px;letter-spacing:.2em;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-top:12px}.scene-drop{background:#eee8dc}.scene-flow{background:#e9e1d3}.scene-ingredients{background:#f3efe6}.scene-finish{background:#e8dfd0;justify-content:center;text-align:center}.scene-finish:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 80%,rgba(187,126,61,.12),transparent 48%)}.finish-copy{position:relative;z-index:4;max-width:650px;margin-top:-40px}.finish-copy h2{font-size:clamp(66px,8vw,112px)}.finish-copy>p:not(.eyebrow){margin:26px auto;max-width:390px}.finish-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.pill-link{padding:14px 20px;border:1px solid var(--ink);font-size:8px;letter-spacing:.17em}.pill-link.dark{background:var(--ink);color:var(--paper)}.serum-pool{position:absolute;width:440px;height:130px;bottom:-58px;left:50%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse at 50% 35%,#f7dba7 0,#d9a15b 24%,#a96832 62%,rgba(166,104,50,0) 72%);filter:blur(2px);opacity:.85}.serum-pool span{position:absolute;inset:18px 60px;border-radius:50%;border-top:2px solid rgba(255,239,198,.75);filter:blur(1px)}.scene-index{position:absolute;z-index:5;bottom:35px;right:var(--pad);font-size:8px;letter-spacing:.18em;color:#8b8174}.scene-index span{padding:0 8px;color:#bd9b70}.side-note{position:absolute;right:var(--pad);top:50%;writing-mode:vertical-rl;font-size:8px;letter-spacing:.2em;color:#918777}.ingredient-orbit{position:absolute;z-index:3;right:9%;bottom:17%;display:flex;flex-direction:column;gap:14px;font-size:7px;letter-spacing:.2em;color:#887d6d}.ingredient-orbit span:before{content:'✳';margin-right:10px;color:#b98247}.closing-note{text-align:center;padding:100px 20px 110px;background:#f6f2e9}.closing-note>p:nth-child(2){font:clamp(38px,5vw,68px)/1.1 var(--serif);margin:0 auto 28px}.closing-note>a{font-size:8px;letter-spacing:.2em;border-bottom:1px solid;padding-bottom:8px}.footer{background:#29261f;color:#eee8dc;padding:55px var(--pad) 25px;display:grid;grid-template-columns:1fr auto;gap:35px;align-items:center}.footer .wordmark{font-size:22px}.footer-links{align-items:center}.footer small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:20px;color:#b7ad9e;font-size:8px;letter-spacing:.16em}.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:none}@keyframes dropPulse{0%,100%{transform:translateY(-3px) rotate(45deg);opacity:.85}50%{transform:translateY(8px) rotate(45deg);opacity:1}}@media(max-width:760px){.topbar{height:74px}.topbar nav{display:none}.wordmark{font-size:21px}.bag-link{font-size:8px;padding:9px 11px}.scene{min-height:740px;height:100svh;padding:115px 24px 65px}.scene-hero{align-items:flex-start;padding-top:140px}.hero-copy{width:100%;max-width:430px}.hero-copy h1{font-size:clamp(58px,14vw,88px)}.hero-sub{max-width:260px}.hero-product{width:250px;height:400px;right:50%;top:auto;bottom:22px;transform:translateX(50%) scale(.66);transform-origin:bottom center}.product-caption{bottom:-12px}.scene-copy,.scene-copy.right,.scene-copy.left{width:70%;margin:0;align-self:flex-start;padding-top:14vh}.scene-copy h2{font-size:clamp(54px,12vw,78px)}.scene-copy p:not(.eyebrow){max-width:250px;font-size:12px}.scene-flow .scene-copy{margin-left:auto;text-align:right}.scene-flow .scene-copy p:not(.eyebrow){margin-left:auto}.scene-flow .under-link{float:right;clear:both}.side-note{right:15px}.ingredient-orbit{right:8%;bottom:13%;font-size:6px}.scene-index{bottom:22px}.finish-copy{margin-top:-100px}.finish-copy h2{font-size:clamp(62px,13vw,88px)}.serum-pool{width:320px;height:100px}.footer{grid-template-columns:1fr}.footer-links{flex-wrap:wrap;gap:16px}.footer small{grid-column:1}.serum-flow .flow-base{stroke-width:18}.serum-flow .flow-glow{stroke-width:34}.serum-flow .flow-highlight{stroke-width:3}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Photorealistic serum sequence: 16 scroll-scrubbed frames */
+.serum-film{position:fixed;z-index:2;right:5vw;top:50%;width:min(48vw,690px);height:min(88vh,820px);transform:translateY(-50%);pointer-events:none;opacity:0;transition:opacity .35s ease;mix-blend-mode:multiply;display:flex;align-items:center;justify-content:center}
+.serum-film img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 20px 24px rgba(83,53,24,.08))}
+.serum-flow{display:none!important}
+.hero-product{display:none!important}
+.scene-hero{background:#f1ede4}
+@media(max-width:760px){.serum-film{right:50%;top:auto;bottom:1vh;width:min(88vw,440px);height:52vh;transform:translateX(50%);opacity:0}.serum-film img{object-fit:contain}.scene-hero{padding-bottom:45vh}.scene-drop,.scene-flow,.scene-ingredients,.scene-finish{background:#f1ede4}}
+@media(prefers-reduced-motion:reduce){.serum-film{display:none}}
+
+/* WebGL Three.js serum experience */
+.webgl-stage{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+#liquidCanvas{display:block;width:100%;height:100%;outline:0}
+.webgl-fallback{position:absolute;inset:0;display:none;background:radial-gradient(ellipse at 67% 32%,rgba(220,166,91,.22),transparent 38%)}
+.scene{z-index:3}.scene-hero{background:transparent}.scene-drop,.scene-flow,.scene-ingredients,.scene-finish{background:rgba(241,237,228,.66)!important;backdrop-filter:blur(1px)}
+.scene-copy,.finish-copy,.hero-copy,.scene-index,.ingredient-orbit,.side-note{z-index:4}.hero-copy{position:relative;z-index:4}.scene-hero{isolation:isolate}.topbar{z-index:20}.closing-note,.footer{position:relative;z-index:4}
+@media(max-width:760px){.scene-drop,.scene-flow,.scene-ingredients,.scene-finish{background:rgba(241,237,228,.74)!important}}
+@media(prefers-reduced-motion:reduce){.webgl-stage{display:none}}
+
+
+/* Visible serum sequence fallback: shown immediately, enhanced by WebGL when available. */
+.serum-film{
+  position:fixed;
+  z-index:2;
+  right:4vw;
+  top:50%;
+  width:min(47vw,680px);
+  height:min(86vh,780px);
+  transform:translateY(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+  opacity:1;
+  mix-blend-mode:multiply;
+}
+.serum-film img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 22px 28px rgba(75,48,20,.12));
+}
+.webgl-stage{z-index:3}
+.scene{z-index:4}
+.scene-hero{background:transparent!important}
+@media(max-width:760px){
+  .serum-film{
+    top:auto;
+    right:50%;
+    bottom:1vh;
+    width:min(92vw,480px);
+    height:48vh;
+    transform:translateX(50%);
+  }
+  .scene-hero{padding-bottom:42vh}
+}
+@media(prefers-reduced-motion:reduce){
+  .serum-film{opacity:1!important}
+  .webgl-stage{display:none}
+}
